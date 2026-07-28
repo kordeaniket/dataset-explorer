@@ -189,3 +189,6 @@ VITE_API_BASE_URL=http://localhost:5000/api
 - Sorting by year / name
 - Automated API tests (e.g. Jest + Supertest)
 - Docker Compose setup for one-command startup
+
+## Published on vercel domain
+<!-- https://dataset-explorer-blond.vercel.app/ -->
